@@ -2,7 +2,7 @@
 
 # Build on the native platform and cross-compile, so multi-arch builds need
 # no emulation (the runtime stage only copies files).
-FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:373193bcdbf03ded14f4fce730caddd5fd877bebf719d7829c50a75589e45c8d AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:5f45016684b61f62471a0fb44e9f5db16a4583df2cd2897c8e601123415c124d AS build
 
 ENV CGO_ENABLED=0 GOTOOLCHAIN=local
 WORKDIR /src
